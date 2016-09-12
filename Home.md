@@ -1,1 +1,2 @@
-Welcome to the LaboPage wiki!
+石野研究室へようこそ
+
